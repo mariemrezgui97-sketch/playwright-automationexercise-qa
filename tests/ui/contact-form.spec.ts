@@ -12,9 +12,16 @@ test.describe('UI Formulaire de contact', () => {
 
     // 3. Cliquer sur Contact Us
     await page.locator('a[href="/contact_us"]').click();
+    await expect(page).toHaveURL(/\/contact_us/, { timeout: 15000 });
+
+    if (page.url().includes('google_vignette')) {
+      await page.goto('/contact_us', { waitUntil: 'domcontentloaded' });
+    }
 
     // 4. Vérifier que GET IN TOUCH est visible
-    await expect(page.locator('h2.title.text-center', { hasText: /Get In Touch/i })).toBeVisible();
+     await expect(
+      page.getByRole('heading', { name: /get in touch/i }).first()
+    ).toBeVisible({ timeout: 15000 });
 
     // 5. Remplir le formulaire
     await page.locator('[data-qa="name"]').fill('QA Candidate');
