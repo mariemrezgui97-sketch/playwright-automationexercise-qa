@@ -31,7 +31,7 @@ jobs:
         run: npx playwright test --list
 
   e2e-live:
-    name: Live API & UI Tests (manual)
+    name: Live API & UI Tests
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
