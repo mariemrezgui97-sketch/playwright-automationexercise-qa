@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 import { registerConsentHandler } from '../../src/utils/consent';
 
 test.describe('UI Formulaire de contact', () => {
-  test('Test Case 6 - Contact Us Form (complet et dans l ordre)', async ({ page }) => {
+  test('Test Case 6 - Contact Us Form', async ({ page }) => {
     await registerConsentHandler(page);
 
     // 1-2. Ouvrir le site et vérifier la page d'accueil
