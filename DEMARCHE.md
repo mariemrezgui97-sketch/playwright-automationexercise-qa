@@ -3,7 +3,7 @@
 ## 1. Approche technique
 Le projet automatise une sélection de cas de test sur `automationexercise.com` avec **Playwright**, **TypeScript** et le pattern **Page Object Model (POM)** pour la partie UI :
 - **Tests API (`tests/api/`)** : TC1, TC3 et TC5, vérifiant le statut HTTP, le `responseCode` métier et les messages/structures JSON attendus.
-- **Tests UI (`tests/ui/`)** : TC6 (formulaire de contact) et TC9 (recherche et ajout au panier), appuyés sur des Page Objects (ex. `CatalogPage.ts`).
+- **Tests UI (`tests/ui/`)** : TC6 (formulaire de contact) et TC9 (recherche produit), appuyés sur des Page Objects (ex. `CatalogPage.ts`).
 
 ## 2. Collaboration avec l'agent
 J'ai utilisé l'agent comme pair-programmer tout au long du projet :
